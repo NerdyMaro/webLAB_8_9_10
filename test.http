@@ -1,0 +1,91 @@
+### use REST Client extention in vscode , or copy them to postman
+
+### create course 1
+POST http://localhost:5000/courses
+Content-Type: application/json
+
+{
+  "title": "Node.js for beginers",
+  "description": "learn node and express from zero",
+  "instructor": "Mohamed Ali",
+  "price": 200,
+  "category": "Web Development"
+}
+
+### create course 2
+POST http://localhost:5000/courses
+Content-Type: application/json
+
+{
+  "title": "Figma basics",
+  "description": "how to design ui screens",
+  "instructor": "Sara Hassan",
+  "price": 150,
+  "category": "Design",
+  "studentsEnrolled": 12
+}
+
+### missing title, should give 400
+POST http://localhost:5000/courses
+Content-Type: application/json
+
+{
+  "description": "no title here",
+  "price": 50
+}
+
+### get all
+GET http://localhost:5000/courses
+
+### get one (change the id)
+GET http://localhost:5000/courses/PUT_ID_HERE
+
+### update
+PUT http://localhost:5000/courses/PUT_ID_HERE
+Content-Type: application/json
+
+{
+  "price": 99,
+  "studentsEnrolled": 5
+}
+
+### delete
+DELETE http://localhost:5000/courses/PUT_ID_HERE
+
+### ---- books ----
+
+### add book
+POST http://localhost:5000/books
+Content-Type: application/json
+
+{
+  "title": "Clean Code",
+  "author": "Robert Martin"
+}
+
+### add another one not availble
+POST http://localhost:5000/books
+Content-Type: application/json
+
+{
+  "title": "The Alchemist",
+  "author": "Paulo Coelho",
+  "available": false
+}
+
+### no author, should give 400
+POST http://localhost:5000/books
+Content-Type: application/json
+
+{
+  "title": "some book"
+}
+
+### all books
+GET http://localhost:5000/books
+
+### one book
+GET http://localhost:5000/books/PUT_ID_HERE
+
+### delete book
+DELETE http://localhost:5000/books/PUT_ID_HERE

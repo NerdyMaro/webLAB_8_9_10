@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books and Courses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Books and Courses</h1>
+  <p id="msg"></p>
+
+  <h2>Books</h2>
+  <form id="bookForm">
+    <input name="title" placeholder="title" required>
+    <input name="author" placeholder="author" required>
+      <label><input type="checkbox" name="available" checked> available</label>
+    <button>Add book</button>
+  </form>
+  <table>
+    <thead><tr><th>Title</th><th>Author</th><th>Available</th><th></th></tr></thead>
+    <tbody id="booksTable"></tbody>
+  </table>
+
+  <h2>Courses</h2>
+  <form id="courseForm">
+      <input name="title" placeholder="title" required>
+      <input name="description" placeholder="description" required>
+      <input name="instructor" placeholder="instructor" required>
+    <input name="price" type="number" min="0" step="any" placeholder="price" required>
+    <input name="category" placeholder="category" required>
+    <input name="studentsEnrolled" type="number" min="0" placeholder="students (0)">
+    <button id="courseBtn">Add course</button>
+    <button type="button" id="cancelBtn" hidden>Cancel</button>
+  </form>
+  <table>
+    <thead>
+      <tr><th>Title</th><th>Description</th><th>Instructor</th><th>Price</th><th>Category</th><th>Students</th><th></th></tr>
+    </thead>
+    <tbody id="coursesTable"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
