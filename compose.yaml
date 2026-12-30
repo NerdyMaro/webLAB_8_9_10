@@ -11,7 +11,7 @@ services:
   mongo:
     image: mongo:7
     volumes:
-      - mongo_data:/data/db   # so the data stay after we stop it
+      - mongo_data:/data/db   
 
 volumes:
   mongo_data:
