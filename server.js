@@ -2,7 +2,6 @@ require('dotenv').config();
 const mongoose = require('mongoose');
 const app = require('./app');
 
-// railway gives its own PORT
 const port = process.env.PORT || 5000
 const uri = process.env.MONGO_URI;
 
